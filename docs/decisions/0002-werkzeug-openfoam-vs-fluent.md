@@ -1,7 +1,7 @@
 # 0002 – Werkzeug: OpenFOAM oder Fluent (PyFluent + UDF)
 
 - **Datum:** 2026-12-15, aktualisiert 2026-12-16
-- **Status:** vorgeschlagen – OpenFOAM v2406, Bestätigung durch Bastian ausstehend
+- **Status:** angenommen am 2026-12-16 – OpenFOAM v2406
 
 ## Kontext
 Brinkman-Penalisierung existiert bereits in Fluent. Für die BO werden viele Läufe (Hunderte) automatisiert auf dem Cluster gebraucht.
@@ -14,7 +14,7 @@ Cluster (2026-12-16): openfoam/2406 (openfoam.com) und openfoam/10 (openfoam.org
 - **Automatisierung:** OpenFOAM-Cases sind Textdateien (foamlib); Fluent über PyFluent ebenfalls skriptbar, aber mit Lizenz-Checkout und Session-Handling pro Lauf.
 - **Einarbeitung:** Fluent bekannt, OpenFOAM neu.
 
-## Vorschlag
+## Entscheidung
 OpenFOAM **v2406** (openfoam.com): neueste .com-Version auf dem Cluster, `fvOptions`/`codedSource` für schnelle Prototypen, eigener Solver mit `wmake`. Fluent bleibt Referenz (Phase 0) und Rückfallebene.
 
 ## Alternativen

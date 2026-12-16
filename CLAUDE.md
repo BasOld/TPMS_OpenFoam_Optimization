@@ -14,10 +14,9 @@ Ziel: TPMS-Strukturen mit immobilisiertem Pd-Monolayer für die Suzuki-Kupplung 
 ## Cluster (Stand 2026-12-16, Details in docs/cluster.md)
 - OpenFOAM-Module: openfoam/2406 (openfoam.com, neueste .com), openfoam/10 (openfoam.org), dazu ältere (2112, 7, 6, 5, 2.x).
 - Fluent: fluent/2024R2 u. ä.; ca. 20 Fluent-Läufe parallel möglich, evtl. mehr.
-- Vorschlag (ADR 0002): OpenFOAM v2406 als Hauptwerkzeug (fvOptions/codedSource, Solver mit wmake), Fluent als Referenz und Rückfallebene.
+- Entschieden (ADR 0002): OpenFOAM v2406 als Hauptwerkzeug (fvOptions/codedSource, Solver mit wmake), Fluent als Referenz und Rückfallebene.
 
 ## Offene Punkte (vor Festlegung nachfragen, nicht raten)
-- ADR 0002 bestätigen (OpenFOAM v2406).
 - Zeitachse der Messdaten: Batch-Reaktionszeit oder Betriebsdauer im Durchfluss?
 - Job-Scheduler auf dem Cluster (Slurm?) und Partitionen/Kerne pro Job.
 
