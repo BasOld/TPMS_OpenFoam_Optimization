@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+runs/
+!runs/.gitkeep
+# OpenFOAM-Ausgaben
+processor*/
+postProcessing/
+[0-9]*/
+!cases/template/0/
+log.*
+*.foam
+# Solver-Build
+solver/**/Make/linux*
+solver/**/lnInclude/
+*.egg-info/
+.pytest_cache/
+setup_repo.bat

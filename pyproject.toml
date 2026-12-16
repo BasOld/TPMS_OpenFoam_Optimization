@@ -1,0 +1,13 @@
+[project]
+name = "tpms"
+version = "0.1.0"
+description = "TPMS-Geometrien, OpenFOAM-Case-Generierung und Bayesian Optimization für Suzuki-Mikroreaktoren"
+requires-python = ">=3.11"
+dependencies = ["numpy", "scipy", "pandas"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

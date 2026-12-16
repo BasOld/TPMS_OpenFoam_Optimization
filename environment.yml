@@ -1,0 +1,16 @@
+name: tpms-suzuki
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - pandas
+  - pyarrow
+  - matplotlib
+  - pytest
+  - pip
+  - pip:
+      - foamlib        # OpenFOAM-Cases aus Python lesen/schreiben/starten
+      - botorch        # Bayesian Optimization (Multi-Objective, Constraints)
+      - -e .
